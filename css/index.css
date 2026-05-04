@@ -1,0 +1,680 @@
+/* ==================== start general style ====================*/
+/*  */
+* {
+    box-sizing: border-box;
+
+}
+
+body {
+    box-sizing: border-box;
+    font-family: ui-sans-serif,system-ui,sans-serif;
+    margin: 0;
+}
+
+/* h1{
+        font-family: "Inter", sans-serif;
+} */
+.container {
+    width: 90%;
+    max-width: 1152px;
+    margin: auto;
+    padding: 80px 24px;
+}
+
+div img {
+    width: 100%;
+    display: block;
+}
+
+a,
+li {
+    text-decoration: none;
+    list-style: none;
+    color: #99a1af;
+    cursor: pointer;
+}
+
+
+.float-left {
+    float: left;
+}
+
+.float-right {
+    float: right;
+}
+
+.clear {
+    clear: both;
+}
+
+p {
+    color: #4a5565;
+}
+
+/* ==================== end general style ====================*/
+
+/*==================== start header ====================*/
+.header-content {
+    width: 50%;
+    align-items: center;
+}
+
+/* .text-header {
+    width: 80%;
+    margin-block: 50px;
+} */
+
+.header-content h1 {
+    margin-bottom: 24px;
+    font-size: 60px;
+    line-height: 1.25;
+    color: #101828;
+    font-weight: 700;
+    margin-top: 0;
+}
+
+.header-content p {
+    margin-bottom: 32px;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.625;
+    color: #4a5565;
+    margin-top: 0;
+}
+
+.image {
+    width: 40%;
+    margin-inline: 5%;
+
+}
+
+.image img {
+    margin-block: 70px;
+    border-radius: 16px;
+    width: 384px;
+    margin-top: 0;
+}
+
+.button-text span {
+    border-radius: 8px;
+
+    padding: 16px 32px;
+
+    cursor: pointer;
+    font-weight: 500;
+    border-color: transparent;
+}
+
+.button-text .button-black {
+    margin-right: 16px;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    line-height: 1.555;
+    margin-right: 16px;
+}
+
+.button-text .button-white {
+    background-color: white;
+    color: #364153;
+    font-size: 18px;
+    border: 2px solid #D1D5DC;
+}
+
+/*==================== end heder ====================*/
+
+/*==================== Start Content-FitCore Gym ====================*/
+.first-fitcore {
+    margin-bottom: 64px;
+}
+
+.first-text {
+    margin-bottom: 64px;
+    text-align: center;
+}
+
+.first-text h2 {
+    font-size: 36px;
+    margin-bottom: 24px;
+    color: #101828;
+    line-height: 1.11;
+    font-weight: 700;
+}
+
+.first-text p {
+    line-height: 1.4;
+    font-size: 20px;
+    color: #4a5565;
+    max-width: 768px;
+    margin: auto;
+}
+
+.all-cards {
+    margin-bottom: 64px;
+}
+
+.card {
+    text-align: center;
+    border-radius: 16px;
+    width: 32%;
+    padding: 32px;
+}
+
+.card.first-card {
+    background-color: #dbeafe;
+
+}
+
+.card.mid {
+    margin-inline: 2%;
+    background-color: #D0FAE5FF;
+}
+
+.card.card.last {
+    background-color: #F3E8FFFF;
+}
+
+.bo-card1 {
+    width: 64px;
+    height: 64px;
+    background: #155dfc;
+    border-radius: 12px;
+    padding-top: 0.5px;
+    margin: auto;
+    margin-bottom: 24px;
+}
+
+.min-border1 {
+    width: 32px;
+    height: 32px;
+    background: white;
+    border-radius: 8px;
+    margin: 16px auto;
+}
+
+.card h3 {
+    color: #101828;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 16px;
+    font-size: 20px;
+}
+
+.card p {
+    color: #364153;
+    line-height: 1.625;
+    font-size: 14px;
+}
+
+.bo-card2 {
+    width: 64px;
+    height: 64px;
+    background: #009966FF;
+    border-radius: 12px;
+    padding-top: 0.5px;
+    margin: auto;
+    margin-bottom: 24px;
+
+}
+
+.bo-card3 {
+    width: 64px;
+    height: 64px;
+    background: #9810FAFF;
+    border-radius: 25%;
+    padding-top: 0.5px;
+    margin: auto;
+    margin-bottom: 24px;
+
+}
+
+.min-border2 {
+    width: 30px;
+    height: 30px;
+    background: white;
+    border-radius: 50%;
+    margin: 16px auto;
+}
+
+.min-border3 {
+    width: 33px;
+    height: 33px;
+    background: white;
+    border-radius: 20%;
+    margin: 16px auto;
+}
+
+/* .card.last p {
+    padding-bottom: 25px;
+} */
+/*==================== Second-section Content-FitCore Gym ====================*/
+
+.image-two {
+    width: 50%;
+}
+
+.image-two img {
+    border-radius: 12px;
+    height: 320px;
+}
+
+.text-section-two {
+    margin-inline: 5%;
+    width: 40%;
+}
+
+
+.text-section-two h3 {
+    color: #101828;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    font-size: 30px;
+    margin-top: 0;
+}
+
+
+.border-col {
+    border-left: 4px solid black;
+}
+
+.col-section-min {
+    border-left: 4px solid black;
+    padding-left: 24px;
+    margin-bottom: 16px;
+}
+
+.col-section-min h4 {
+    color: #101828;
+    font-size: 20px;
+    margin-bottom: 8px;
+    margin-top: 0;
+}
+
+.col-section-min p {
+    color: #4a5565;
+    line-height: 1.5;
+    font-size: 16px;
+    margin-block: 0;
+}
+
+/*==================== End Content-FitCore Gym ====================*/
+
+/* ==================== Start What Our Members ==================== */
+.members {
+    background-color: #F9FAFBFF;
+}
+
+.header-our-members {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.header-our-members h2 {
+    color: #101828;
+    font-size: 36px;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.header-our-members p {
+    color: #4a5565;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.content-our-members {
+    margin-bottom: 64px;
+}
+
+.card-member {
+    padding: 32px;
+    border: 1px #bedbff solid;
+    border-radius: 12px;
+    width: 32%;
+}
+
+.card-member.mid {
+    margin-inline: 20px;
+}
+
+.content-card-one {
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.image-card {
+    width: 64px;
+    height: 64px;
+    margin-right: 16px;
+}
+
+.image-card img {
+    border-radius: 50%;
+
+}
+
+.text-card {
+    width: 60%;
+    margin-top: 5px;
+}
+
+.text-card h4 {
+    color: #101828;
+    font-size: 18px;
+    line-height: 1.55;
+    margin-block: 0;
+}
+
+.text-card p {
+    margin-block: 0;
+    color: #4a5565;
+}
+
+.bg-1 {
+    background-color: #eff6ff;
+}
+
+.bg-2 {
+    background-color: #ecfdf5;
+}
+
+.bg-3 {
+    background-color: #faf5ff;
+}
+
+.card-member p {
+    color: #364153;
+    line-height: 1.625;
+}
+
+/*==================== Start footer-outr-member ==================== */
+.footer-our-member {
+    background-color: #F1F5F9;
+    border-radius: 16px;
+    padding: 48px;
+    border: 1px solid #e2e8f0;
+}
+
+.info-content {
+    text-align: center;
+
+}
+
+.mg-32 {
+    margin-right: 32px;
+}
+
+.box-info {
+    width: 22%;
+}
+
+.num {
+    color: black;
+    font-weight: 700;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.text-num {
+    color: #4a5565;
+    text-align: center;
+}
+
+/*==================== End footer-outr-member ==================== */
+
+/* ==================== End What Our Members ==================== */
+/*==================== Start Fitness Journey ====================*/
+
+
+.text-fitness {
+    margin-bottom: 48px;
+    text-align: center;
+}
+
+.text-fitness h2 {
+    color: #101828;
+    font-size: 36px;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.text-fitness p {
+    line-height: 1.4;
+    font-size: 20px;
+    color: #4a5565;
+    max-width: 768px;
+    margin: 0 auto;
+}
+
+.mini-container {
+    padding: 48px;
+    border-radius: 16px;
+    background-color: #F9FAFBFF;
+    margin: auto;
+    width: 80%;
+}
+
+.Fn-Ls,
+.E-mail,
+.phone,
+.Membership,
+.goals {
+    margin-bottom: 24px;
+}
+
+.first-inp {
+    width: 49%;
+}
+
+.first-inp.mid {
+    margin-right: 2%;
+}
+
+form label {
+    color: #364153;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.55;
+    margin-bottom: 12px;
+    display: block;
+}
+
+form input {
+    font-size: 18px;
+    padding-block: 18px;
+    padding-inline: 24px;
+    line-height: 1.55;
+    border: 1px solid #d1d5dc;
+    border-radius: 8px;
+    background-color: #F9FAFBFF;
+    width: 100%;
+}
+
+form select {
+    font-size: 18px;
+    line-height: 1.55;
+    padding-block: 16px;
+    padding-inline: 24px;
+    border-radius: 8px;
+    border: 1px solid #d1d5dc;
+    width: 100%;
+    background-color: #0000;
+}
+
+form textarea {
+    font-size: 18px;
+    padding-block: 16px;
+    padding-inline: 24px;
+    border-radius: 8px;
+    border: 1px solid #d1d5dc;
+    line-height: 1.55;
+    height: 96px;
+    resize: vertical;
+    width: 100%;
+    background-color: #0000;
+
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #00000000;
+    box-shadow: 0 0 0 3px;
+}
+
+
+
+button[type="submit"] {
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 24px;
+    padding-block: 16px;
+    padding-inline: 32px;
+    font-family: system-ui;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+button[type="submit"]:hover {
+    background-color: #333;
+}
+
+form p {
+    text-align: center;
+    color: #4a5565;
+    font-size: 14px;
+    line-height: 1.42;
+}
+
+/*==================== End Fitness Journey ====================*/
+
+/*==================== Start Footer ====================*/
+.footer {
+    color: white;
+    background-color: #101828;
+    font-family: system-ui;
+
+}
+
+.footer-info {
+    margin-bottom: 48px;
+    height: 271px;
+}
+
+.first {
+    width: 50%;
+}
+
+.mid-footer {
+    width: 20%;
+    margin-left: 5%;
+    height: 100%;
+
+}
+
+.last-footer {
+    width: 20%;
+    margin-left: 5%;
+    height: 100%;
+}
+
+.col-footer h3 {
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    font-size: 30px;
+    margin-top: 0;
+}
+
+.col-footer h4 {
+    font-size: 20px;
+    margin-bottom: 16px;
+    margin-top: 0;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.last-footer h4 {
+    font-size: 20px;
+    margin-bottom: 16px;
+    margin-top: 0;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.p-grey {
+    color: #99a1af;
+    line-height: 1.6;
+}
+
+.fo-16 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: white;
+    font-weight: 500;
+}
+
+.col-footer p {
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #99a1af;
+    line-height: 1.625;
+    font-size: 18px;
+}
+
+.mg-12 {
+    margin-bottom: 12px;
+}
+
+.first ul {
+    display: flex;
+    list-style: none;
+    margin-block: 0;
+    padding-left: 0;
+}
+
+.mid-footer ul {
+    margin-block: 0;
+    padding-left: 0;
+
+}
+
+.mg-24 {
+    margin-right: 24px;
+}
+
+.mid-footer .mg-25 {
+    margin-bottom: 25px;
+}
+
+.mid-footer ul a {
+    color: #99a1af;
+    margin-block: 0;
+    font-size: 16px;
+    line-height: 1.4;
+
+}
+
+.footer-last {
+    padding-top: 32px;
+    border-top: 1px #364153 solid;
+}
+
+.footer-last p,
+a {
+    color: #6a7282;
+    margin-block: 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+
+/*==================== End Footer ====================*/
